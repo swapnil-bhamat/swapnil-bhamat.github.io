@@ -1,16 +1,11 @@
-# React + Vite
+# swapnil-bhamat.github.io
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My resume and personal projects as one web page: <https://swapnil-bhamat.github.io/>.
 
-Currently, two official plugins are available:
+Plain HTML and CSS, with no JavaScript, so search engines and AI crawlers can read everything.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+To change the text:
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Edit `content.json`.
+2. Run `python3 build.py`, which writes the text into `index.html`.
+3. Open `index.html` in a browser to check it, then open a pull request. Merging to `master` publishes it.
