@@ -93,7 +93,7 @@
       "stack": "JavaScript, on-device OCR, PWA",
       "image": "images/shelfscan.webp",
       "alt": "ShelfScan shopping list with a running total of ₹1,397 against a ₹2,000 budget",
-      "live": "https://shelfscan-app.pages.dev/"
+      "live": "https://shelfscanindia.pages.dev/"
     },
     {
       "name": "MoneyGrid",
