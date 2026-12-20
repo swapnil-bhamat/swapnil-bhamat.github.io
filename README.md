@@ -1,16 +1,8 @@
-# React + Vite
+# swapnil-bhamat.github.io
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My resume and personal projects as one web page: <https://swapnil-bhamat.github.io/>.
 
-Currently, two official plugins are available:
+Plain HTML, CSS and a small script, with no build step.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **To change the text, edit `content.json`.** `site.js` fills the page from it.
+- To check it locally, run `python3 -m http.server` in this folder and open <http://localhost:8000>. Opening `index.html` directly won't work, because browsers block reading `content.json` from a file.

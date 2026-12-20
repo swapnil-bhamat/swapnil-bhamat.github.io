@@ -1,0 +1,150 @@
+{
+  "headline": "Software architect and full-stack engineer",
+  "intro": [
+    "I’m Swapnil. I led the move of a core order platform, serving up to 3 million requests a day, to one codebase. I also built an AI agent that about 40 support staff use to solve customer order problems.",
+    "13+ years in TypeScript, Node.js, React and AWS. Today I’m a Senior Software Engineer on the architecture track at Pixartprinting, a Cimpress company, working remotely from Nagpur, India."
+  ],
+  "links": {
+    "resume": "Swapnil_Bhamat_Resume.pdf",
+    "email": "swapnil.p.bhamat@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/swapnil-bhamat",
+    "github": "https://github.com/swapnil-bhamat"
+  },
+  "experience": [
+    {
+      "company": "Pixartprinting, a Cimpress company",
+      "place": "Remote, India",
+      "roles": [
+        {
+          "title": "Senior Software Engineer (Architecture Track)",
+          "period": "Nov 2021 – Present",
+          "points": [
+            "Proposed and led the move of the core order and customer backend from 4 repositories to one NestJS monorepo used by 6 engineers. Build and deployment time fell from about 25–30 minutes to 10.",
+            "The order service handles 2–3 million requests a day depending on the season, with peaks of about 18,000 a minute and zero-downtime releases.",
+            "Built an LLM agent with RAG (AWS Bedrock, Claude, LangChain) that about 40 support staff use. It checks live logs, order data and similar past fixes, then explains the likely cause of an order problem.",
+            "Owned the frontend and backend of Gifta.com, an online shop for personalised gifts. Built its design system, started its move to TypeScript, and cut mobile loading time (LCP) by 4–5 seconds.",
+            "Worked on event-driven integrations on AWS, and designed parallel processing for large payment files.",
+            "Championed AI-assisted development with Claude Code, and mentored 4 engineers."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "IndiaNIC Infotech",
+      "place": "Ahmedabad, India",
+      "roles": [
+        {
+          "title": "Senior Software Engineer",
+          "period": "Jun 2021 – Oct 2021",
+          "points": [
+            "Sped up ERP dashboards with 20+ widgets that took over 2 minutes to load, using bundle splitting, lazy loading and placeholders."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Amla Commerce",
+      "place": "Nagpur, India",
+      "roles": [
+        {
+          "title": "Technical Lead",
+          "period": "Jan 2020 – May 2021",
+          "points": [
+            "Owned the architecture of Artifi, a multi-tenant 2D/3D product customizer used by about 15 enterprise clients, and led its move to React and TypeScript.",
+            "Automated CI/CD and was the technical point of contact for architecture reviews and estimates."
+          ]
+        },
+        {
+          "title": "Senior Software Engineer",
+          "period": "Jan 2017 – Dec 2019",
+          "points": [
+            "Migrated legacy ES5 apps to React and TypeScript, and built REST APIs with Node.js and TypeORM.",
+            "Built image processing that renders multi-layer print graphics in real time."
+          ]
+        },
+        {
+          "title": "Software Engineer",
+          "period": "Sep 2014 – Jan 2017",
+          "points": [
+            "Developed Canvas and Fabric.js features for the Artifi customizer."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Zeon Solutions",
+      "place": "Nagpur, India",
+      "roles": [
+        {
+          "title": "Junior Web Developer",
+          "period": "Jun 2013 – Aug 2014",
+          "points": [
+            "Built cross-browser web applications and kiosk interfaces in JavaScript."
+          ]
+        }
+      ]
+    }
+  ],
+  "projectsIntro": "I design, build and run these myself. All three are live and work offline.",
+  "projects": [
+    {
+      "name": "ShelfScan",
+      "summary": "Photograph a shelf price label and the item lands in your cart, with a running total against your budget.",
+      "stack": "JavaScript, on-device OCR, PWA",
+      "image": "images/shelfscan.webp",
+      "alt": "ShelfScan shopping list with a running total of ₹1,397 against a ₹2,000 budget",
+      "live": "https://swapnil-bhamat.github.io/shelf-scan/"
+    },
+    {
+      "name": "MoneyGrid",
+      "summary": "One place for a family’s net worth, cash flow, goals and progress to financial independence.",
+      "stack": "React, TypeScript, IndexedDB, PWA",
+      "image": "images/moneygrid.webp",
+      "alt": "MoneyGrid home screen with sample data: net worth, savings rate, goals and asset split",
+      "live": "https://moneygrid.netlify.app"
+    },
+    {
+      "name": "MarkFlow",
+      "summary": "A Markdown workspace where the preview is live: tick a checkbox and the Markdown source updates.",
+      "stack": "Next.js, TypeScript, IndexedDB, PWA",
+      "image": "images/markflow.webp",
+      "alt": "MarkFlow with a release checklist open in the editor and its live preview",
+      "live": "https://mark-flow.netlify.app",
+      "code": "https://github.com/swapnil-bhamat/mark-flow"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Backend",
+      "items": "Node.js, NestJS, TypeScript, REST APIs, TypeORM, MySQL, Redis, DynamoDB"
+    },
+    {
+      "name": "Frontend",
+      "items": "React, Next.js, Redux, design systems, Core Web Vitals, HTML5 Canvas, Fabric.js, Three.js"
+    },
+    {
+      "name": "Architecture",
+      "items": "Service boundaries, API contracts and versioning, event-driven systems, monorepos, multi-tenant SaaS, backend-for-frontend"
+    },
+    {
+      "name": "AI",
+      "items": "LLM agents and RAG with AWS Bedrock, Claude and LangChain; Claude Code"
+    },
+    {
+      "name": "Cloud and delivery",
+      "items": "AWS (Lambda, S3, SNS, SQS, CloudWatch), Docker, CI/CD, Jenkins, Playwright, Jest"
+    },
+    {
+      "name": "Security",
+      "items": "Role-based access, input validation, rate limiting, AWS Secrets Manager, IAM, Snyk"
+    },
+    {
+      "name": "Education",
+      "items": "Bachelor of Engineering in Information Technology, Nagpur University, 2007–2012, Grade A"
+    },
+    {
+      "name": "Languages",
+      "items": "English, Hindi, Marathi"
+    }
+  ]
+}

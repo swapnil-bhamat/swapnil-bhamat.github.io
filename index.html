@@ -2,25 +2,103 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Swapnil Bhamat resume website" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Swapnil Bhamat: Software Architect, Node.js, TypeScript, React, AWS</title>
+    <link rel="preload" href="hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+    <meta
+      name="description"
+      content="Software architect and full-stack engineer with 13+ years in TypeScript, Node.js, React and AWS. Experience, personal projects and resume."
+    />
     <meta name="author" content="Swapnil Bhamat" />
-    <title>Resume - Swapnil Pramod Bhamat</title>
-    <!-- Custom fonts -->
-    <link
-      href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700"
-      rel="stylesheet"
-      type="text/css"
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f6f8f9" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#10181e" media="(prefers-color-scheme: dark)" />
+    <link rel="canonical" href="https://swapnil-bhamat.github.io/" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://swapnil-bhamat.github.io/" />
+    <meta property="og:title" content="Swapnil Bhamat: Software Architect and Full-Stack Engineer" />
+    <meta
+      property="og:description"
+      content="Experience, personal projects and resume. TypeScript, Node.js, React, AWS and LLM agents."
     />
-    <link
-      href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i"
-      rel="stylesheet"
-      type="text/css"
-    />
+    <meta property="og:image" content="https://swapnil-bhamat.github.io/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Swapnil Bhamat, software architect and full-stack engineer" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Swapnil Bhamat",
+        "jobTitle": "Senior Software Engineer (Architecture Track)",
+        "worksFor": { "@type": "Organization", "name": "Pixartprinting" },
+        "address": { "@type": "PostalAddress", "addressLocality": "Nagpur", "addressCountry": "IN" },
+        "url": "https://swapnil-bhamat.github.io/",
+        "sameAs": ["https://www.linkedin.com/in/swapnil-bhamat", "https://github.com/swapnil-bhamat"],
+        "knowsAbout": [
+          "Software architecture",
+          "TypeScript",
+          "Node.js",
+          "NestJS",
+          "React",
+          "AWS",
+          "LLM agents",
+          "Retrieval-augmented generation"
+        ]
+      }
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="site.js" defer></script>
   </head>
-  <body id="page-top">
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <a class="brand" href="#main">Swapnil Bhamat</a>
+      <nav aria-label="Sections">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <main id="main">
+      <div class="hero">
+        <div>
+          <h1 id="headline">Software architect and full-stack engineer</h1>
+          <div id="intro"></div>
+          <p class="actions">
+            <a class="button" data-link="resume" href="Swapnil_Bhamat_Resume.pdf">Resume (PDF)</a>
+            <a data-link="email" href="mailto:swapnil.p.bhamat@gmail.com">Email</a>
+            <a data-link="linkedin" href="https://www.linkedin.com/in/swapnil-bhamat">LinkedIn</a>
+            <a data-link="github" href="https://github.com/swapnil-bhamat">GitHub</a>
+          </p>
+          <p id="notice" hidden>The details could not be loaded. Please open the resume instead.</p>
+          <noscript><p>This page needs JavaScript. My resume above has the same details.</p></noscript>
+        </div>
+        <img src="images/swapnil.webp" alt="Swapnil Bhamat" width="200" height="200" />
+      </div>
+      <section id="experience">
+        <h2>Experience</h2>
+        <div id="jobs"></div>
+      </section>
+      <section id="projects">
+        <h2>Personal projects</h2>
+        <p class="intro" id="projects-intro"></p>
+        <div class="products" id="project-list"></div>
+      </section>
+      <section id="skills">
+        <h2>Skills and education</h2>
+        <dl class="skills" id="skill-list"></dl>
+      </section>
+      <section id="contact">
+        <h2>Contact</h2>
+        <p class="intro">
+          Email is the best way to reach me:
+          <a data-link="email" href="mailto:swapnil.p.bhamat@gmail.com">swapnil.p.bhamat@gmail.com</a>
+        </p>
+      </section>
+    </main>
   </body>
 </html>
