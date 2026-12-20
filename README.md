@@ -2,7 +2,10 @@
 
 My resume and personal projects as one web page: <https://swapnil-bhamat.github.io/>.
 
-Plain HTML, CSS and a small script, with no build step.
+Plain HTML and CSS, with no JavaScript, so search engines and AI crawlers can read everything.
 
-- **To change the text, edit `content.json`.** `site.js` fills the page from it.
-- To check it locally, run `python3 -m http.server` in this folder and open <http://localhost:8000>. Opening `index.html` directly won't work, because browsers block reading `content.json` from a file.
+To change the text:
+
+1. Edit `content.json`.
+2. Run `python3 build.py`, which writes the text into `index.html`.
+3. Open `index.html` in a browser to check it, then open a pull request. Merging to `master` publishes it.

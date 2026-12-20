@@ -50,7 +50,6 @@
       }
     </script>
     <link rel="stylesheet" href="styles.css" />
-    <script src="site.js" defer></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -66,37 +65,190 @@
     <main id="main">
       <div class="hero">
         <div>
-          <h1 id="headline">Software architect and full-stack engineer</h1>
-          <div id="intro"></div>
+          <!-- intro -->
+<h1>Software architect and full-&#8288;stack engineer</h1>
+<p class="lead">I’m Swapnil. I led the move of a core order platform, serving up to 3 million requests a day, to one codebase. I also built an AI agent that about 40 support staff use to solve customer order problems.</p>
+<p>13+ years in TypeScript, Node.js, React and AWS. Today I’m a Senior Software Engineer on the architecture track at Pixartprinting, a Cimpress company, working remotely from Nagpur, India.</p>
+<!-- /intro -->
           <p class="actions">
-            <a class="button" data-link="resume" href="Swapnil_Bhamat_Resume.pdf">Resume (PDF)</a>
-            <a data-link="email" href="mailto:swapnil.p.bhamat@gmail.com">Email</a>
-            <a data-link="linkedin" href="https://www.linkedin.com/in/swapnil-bhamat">LinkedIn</a>
-            <a data-link="github" href="https://github.com/swapnil-bhamat">GitHub</a>
+            <!-- links -->
+<a href="Swapnil_Bhamat_Resume.pdf" class="button">Resume (PDF)</a>
+<a href="mailto:swapnil.p.bhamat@gmail.com">Email</a>
+<a href="https://www.linkedin.com/in/swapnil-bhamat">LinkedIn</a>
+<a href="https://github.com/swapnil-bhamat">GitHub</a>
+<!-- /links -->
           </p>
-          <p id="notice" hidden>The details could not be loaded. Please open the resume instead.</p>
-          <noscript><p>This page needs JavaScript. My resume above has the same details.</p></noscript>
         </div>
         <img src="images/swapnil.webp" alt="Swapnil Bhamat" width="200" height="200" />
       </div>
       <section id="experience">
         <h2>Experience</h2>
-        <div id="jobs"></div>
+        <!-- experience -->
+<article class="job">
+<div class="job-head">
+<h3>Pixartprinting, a Cimpress company</h3>
+<p>Remote, India</p>
+</div>
+<div>
+<div class="role">
+<h4>Senior Software Engineer (Architecture Track)</h4>
+<p class="period">Nov 2021 – Present</p>
+<ul>
+<li>Proposed and led the move of the core order and customer backend from 4 repositories to one NestJS monorepo used by 6 engineers. Build and deployment time fell from about 25–30 minutes to 10.</li>
+<li>The order service handles 2–3 million requests a day depending on the season, with peaks of about 18,000 a minute and zero-downtime releases.</li>
+<li>Built an LLM agent with RAG (AWS Bedrock, Claude, LangChain) that about 40 support staff use. It checks live logs, order data and similar past fixes, then explains the likely cause of an order problem.</li>
+<li>Owned the frontend and backend of Gifta.com, an online shop for personalised gifts. Built its design system, started its move to TypeScript, and cut mobile loading time (LCP) by 4–5 seconds.</li>
+<li>Worked on event-driven integrations on AWS, and designed parallel processing for large payment files.</li>
+<li>Championed AI-assisted development with Claude Code, and mentored 4 engineers.</li>
+</ul>
+</div>
+</div>
+</article>
+<article class="job">
+<div class="job-head">
+<h3>IndiaNIC Infotech</h3>
+<p>Ahmedabad, India</p>
+</div>
+<div>
+<div class="role">
+<h4>Senior Software Engineer</h4>
+<p class="period">Jun 2021 – Oct 2021</p>
+<ul>
+<li>Sped up ERP dashboards with 20+ widgets that took over 2 minutes to load, using bundle splitting, lazy loading and placeholders.</li>
+</ul>
+</div>
+</div>
+</article>
+<article class="job">
+<div class="job-head">
+<h3>Amla Commerce</h3>
+<p>Nagpur, India</p>
+</div>
+<div>
+<div class="role">
+<h4>Technical Lead</h4>
+<p class="period">Jan 2020 – May 2021</p>
+<ul>
+<li>Owned the architecture of Artifi, a multi-tenant 2D/3D product customizer used by about 15 enterprise clients, and led its move to React and TypeScript.</li>
+<li>Automated CI/CD and was the technical point of contact for architecture reviews and estimates.</li>
+</ul>
+</div>
+<div class="role">
+<h4>Senior Software Engineer</h4>
+<p class="period">Jan 2017 – Dec 2019</p>
+<ul>
+<li>Migrated legacy ES5 apps to React and TypeScript, and built REST APIs with Node.js and TypeORM.</li>
+<li>Built image processing that renders multi-layer print graphics in real time.</li>
+</ul>
+</div>
+<div class="role">
+<h4>Software Engineer</h4>
+<p class="period">Sep 2014 – Jan 2017</p>
+<ul>
+<li>Developed Canvas and Fabric.js features for the Artifi customizer.</li>
+</ul>
+</div>
+</div>
+</article>
+<article class="job">
+<div class="job-head">
+<h3>Zeon Solutions</h3>
+<p>Nagpur, India</p>
+</div>
+<div>
+<div class="role">
+<h4>Junior Web Developer</h4>
+<p class="period">Jun 2013 – Aug 2014</p>
+<ul>
+<li>Built cross-browser web applications and kiosk interfaces in JavaScript.</li>
+</ul>
+</div>
+</div>
+</article>
+<!-- /experience -->
       </section>
       <section id="projects">
         <h2>Personal projects</h2>
-        <p class="intro" id="projects-intro"></p>
-        <div class="products" id="project-list"></div>
+        <!-- projects -->
+<p class="intro">I design, build and run these myself. All three are live and work offline.</p>
+<div class="products">
+<article>
+<img src="images/shelfscan.webp" alt="ShelfScan shopping list with a running total of ₹1,397 against a ₹2,000 budget" width="960" height="600" loading="lazy" />
+<h3>ShelfScan</h3>
+<p>Photograph a shelf price label and the item lands in your cart, with a running total against your budget.</p>
+<p class="stack">JavaScript, on-device OCR, PWA</p>
+<p class="actions">
+<a href="https://swapnil-bhamat.github.io/shelf-scan/" aria-label="Open ShelfScan">Open the app</a>
+</p>
+</article>
+<article>
+<img src="images/moneygrid.webp" alt="MoneyGrid home screen with sample data: net worth, savings rate, goals and asset split" width="960" height="600" loading="lazy" />
+<h3>MoneyGrid</h3>
+<p>One place for a family’s net worth, cash flow, goals and progress to financial independence.</p>
+<p class="stack">React, TypeScript, IndexedDB, PWA</p>
+<p class="actions">
+<a href="https://moneygrid.netlify.app" aria-label="Open MoneyGrid">Open the app</a>
+</p>
+</article>
+<article>
+<img src="images/markflow.webp" alt="MarkFlow with a release checklist open in the editor and its live preview" width="960" height="600" loading="lazy" />
+<h3>MarkFlow</h3>
+<p>A Markdown workspace where the preview is live: tick a checkbox and the Markdown source updates.</p>
+<p class="stack">Next.js, TypeScript, IndexedDB, PWA</p>
+<p class="actions">
+<a href="https://mark-flow.netlify.app" aria-label="Open MarkFlow">Open the app</a>
+<a href="https://github.com/swapnil-bhamat/mark-flow" aria-label="MarkFlow code on GitHub">View the code</a>
+</p>
+</article>
+</div>
+<!-- /projects -->
       </section>
       <section id="skills">
         <h2>Skills and education</h2>
-        <dl class="skills" id="skill-list"></dl>
+        <dl class="skills">
+          <!-- skills -->
+<div>
+<dt>Backend</dt>
+<dd>Node.js, NestJS, TypeScript, REST APIs, TypeORM, MySQL, Redis, DynamoDB</dd>
+</div>
+<div>
+<dt>Frontend</dt>
+<dd>React, Next.js, Redux, design systems, Core Web Vitals, HTML5 Canvas, Fabric.js, Three.js</dd>
+</div>
+<div>
+<dt>Architecture</dt>
+<dd>Service boundaries, API contracts and versioning, event-driven systems, monorepos, multi-tenant SaaS, backend-for-frontend</dd>
+</div>
+<div>
+<dt>AI</dt>
+<dd>LLM agents and RAG with AWS Bedrock, Claude and LangChain; Claude Code</dd>
+</div>
+<div>
+<dt>Cloud and delivery</dt>
+<dd>AWS (Lambda, S3, SNS, SQS, CloudWatch), Docker, CI/CD, Jenkins, Playwright, Jest</dd>
+</div>
+<div>
+<dt>Security</dt>
+<dd>Role-based access, input validation, rate limiting, AWS Secrets Manager, IAM, Snyk</dd>
+</div>
+<div>
+<dt>Education</dt>
+<dd>Bachelor of Engineering in Information Technology, Nagpur University, 2007–2012, Grade A</dd>
+</div>
+<div>
+<dt>Languages</dt>
+<dd>English, Hindi, Marathi</dd>
+</div>
+<!-- /skills -->
+        </dl>
       </section>
       <section id="contact">
         <h2>Contact</h2>
         <p class="intro">
           Email is the best way to reach me:
-          <a data-link="email" href="mailto:swapnil.p.bhamat@gmail.com">swapnil.p.bhamat@gmail.com</a>
+          <!-- contact -->
+<a href="mailto:swapnil.p.bhamat@gmail.com">swapnil.p.bhamat@gmail.com</a>
+<!-- /contact -->
         </p>
       </section>
     </main>
